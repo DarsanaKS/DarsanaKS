@@ -28,7 +28,7 @@ hide:
 <img src = "assets/img/dar-photo.JPG"/>  
 </span>
 <span>  
-[CV PDF](./cv-files/DarsanaKS_CV.pdf "CV"){ .md-button target="_blank" rel="noopener noreferrer" } 
+[CV PDF](./cv-files/Darsana-ks-cv-eu.pdf "CV"){ .md-button target="_blank" rel="noopener noreferrer" } 
 </span>
 
 </div>

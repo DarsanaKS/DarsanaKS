@@ -1,4 +1,4 @@
-# Darsana K S[^↗^](./DarsanaKS_CV.pdf "CV"){ target="_blank" rel="noopener noreferrer" }  
+# Darsana K S[^↗^](./Darsana-ks-cv-eu.pdf "CV"){ target="_blank" rel="noopener noreferrer" }  
 
 ## Technical Writer | Documentation Specialist  
 
@@ -16,7 +16,7 @@ I am a versatile technical writer (English), specialized in architecting and man
 - 15 years of overall experience in the IT and software industry.  
 - Proficient in creating clear and concise, user-friendly documentation for developers and end users. Authored comprehensive product documentation for a platform-based product.  
 - Proven capability in owning and managing the documentation lifecycle for a start-up environment.  
-- Experienced in creating content strategy, tooling, and document infrastructure aligning with the latest industry standards.  
+- Experienced in creating content strategy, tooling, and document infrastructure aligning with the latest industry standards. Created scalable documentation using docs-as-code with Python scripts and AI-assisted automations.  
 - Efficient in collaborating with SMEs, DevOps, QA, project managers, delivery managers, and stakeholders to ensure accuracy and usability of content.  
 - Experienced in mentoring the doc team by preparing templates, style guides, documentation standards, best practices, and review processes.  
 
@@ -25,7 +25,7 @@ I am a versatile technical writer (English), specialized in architecting and man
 - **Documentation**:  
     - User manuals, API documentation, functional requirement specs, test cases, release notes, use cases, case studies, FAQs, deployment procedures, how to videos, etc.
     - Docs-as-code, Topic-based authoring, DITA, Information Architechture (Diátaxis)  
-- **Tools**: MS Office, VS Code, Git, JIRA, Confluence, Open Project, Markdown, YAML, HTML, CSS, JS, Python, Jinja, SQL, MK Docs, RoboHelp, MadcapFlare, MS Visio, SnagIT, Greenshot, Adobe Acrobat, Postman, Swagger, Liferay, EIQ Platform.
+- **Tools**: Git, JIRA, Confluence, Open Project, Markdown, YAML, HTML, CSS, JS, Python, Jinja,  MS Office, VS Code, SQL, MK Docs, RoboHelp, MadcapFlare, MS Visio, SnagIT, Greenshot, Adobe Acrobat, Postman, Swagger, Liferay, EIQ Platform.
 - **Technology**: Tech enthusiast experienced in domains like RPA, AI, ML, RAG, LLM, Gen AI, AI Agent, prompt engineering, etc.
 - **Testing**: Manual testing, API testing, user experience testing, and UI/ UX validation.
 - **Soft Skills**: Good verbal and written communication in English, strong collaborative and analytical skills, proactive, and efficiency in task management.
@@ -34,9 +34,11 @@ I am a versatile technical writer (English), specialized in architecting and man
 
 - PG Diploma in Computer Applications, 2006 | LBS Institute of Science and Technology, India
 - M. Sc. Mathematics, 2005 | University of Calicut (**H+**), India
+-  B. Sc. Mathematics, 2001 | University of Calicut (**H+**), India
 
 ## Certifications  
 
+- Real World AI with Claude, 2026
 - Foundations of Project Management, 2026
 - Product Management Essentials, 2026  
 - GenAI in Testing and Documentation, 2026  
@@ -48,7 +50,7 @@ I am a versatile technical writer (English), specialized in architecting and man
 
 ## Work Experience
 
-**Jul 2021&ndash;Present (5Y+)**  
+**Jul 2021&ndash;Dec 2026 (5Y+)**  
 *Documentation Specialist << Technical Writer* || EvoluteIQ Solutions Pvt. Ltd., Bangalore, India
 
 - Creating documentation for the **EIQ Platform** (**SaaS** version, **eiq360.ai** available in Google Marketplace).
@@ -110,12 +112,12 @@ I am a versatile technical writer (English), specialized in architecting and man
 
 ## Personal Information  
 
-**Languages**: English, German (Basic-A1), Hindi, Malayalam, Kannada, Tamil  
+**Languages**: English (full professional proficiency), German (A1, learning), Hindi, Malayalam, Kannada, Tamil  
 **Hobbies**: Drawing, Badminton  
 **Marital Status**: Married  
 **Children**: 1  
 **Current RP Address**: Hungary, 1097 Budapest, Toth Kalman Utca.  
-**Visa Staus**: Family Reunification RP, Hungary
+**Visa Staus**: Family Reunification RP, Hungary, EU
 
 ## Declaration  
 

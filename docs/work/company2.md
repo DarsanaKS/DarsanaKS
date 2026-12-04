@@ -64,7 +64,7 @@
         <div class="company-name" markdown="1">  
         <h2 id="eiq"><a href="https://evoluteiq.com/" target="_blank" style="font-size: inherit; text-decoration: none;"><span title="www.evoluteiq.com">EvoluteIQ Solutions Pvt. Ltd.</span></a>, Bangalore, India</h2>
         </div>
-        <div class="year">Jul 2021 to Present</div>
+        <div class="year">Jul 2021 to Dec 2026</div>
         <div class="role">Documentation Specialist << Technical Writer</div>
         <ul class="profile-details">
             <li>Creating user manual for EIQ Platform.</li>

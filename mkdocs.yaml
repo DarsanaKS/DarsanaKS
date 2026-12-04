@@ -106,6 +106,8 @@ markdown_extensions:
 
 extra_javascript:
   - assets/js/styles.js
+  - assets/js/redoc-fix.js
+  - assets/js/redoc.standalone.js
 extra_css:
   - assets/stylesheets/styles2.css
   - assets/stylesheets/landing-page.css
